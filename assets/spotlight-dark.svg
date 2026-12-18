@@ -7,7 +7,7 @@
 <rect x="102" y="32" width="74" height="19" rx="9.5" fill="#2dd4bf22" stroke="#2dd4bf66"/>
 <text x="139" y="45.5" font-size="10" font-weight="700" letter-spacing="1.2" text-anchor="middle" fill="#2dd4bf">FLAGSHIP</text>
 <circle cx="190" cy="41.5" r="3" fill="#3fb950"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="199" y="45.5" font-size="10.5" font-weight="600" fill="#9198a1">v1.0.6 · updated Oct 2026</text>
+<text x="199" y="45.5" font-size="10.5" font-weight="600" fill="#9198a1">v1.1.0 · updated Dec 2026</text>
 <text x="101" y="82" font-size="27" font-weight="800" letter-spacing="-0.5" fill="#e6edf3">FisioChecks</text>
 <text x="28" y="116" font-size="13" fill="#9198a1">Clinical calculator for respiratory</text>
 <text x="28" y="133" font-size="13" fill="#9198a1">physiotherapists and intensivists. Formulas</text>
